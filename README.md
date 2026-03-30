@@ -47,6 +47,10 @@ Claude: I'll set up RAG-powered chat for mybakery.com.
 You:    Done. Live chat on my site in under 60 seconds.
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/gogabrielordonez-mcp-ragchat).
+
 ## Quick Start
 
 **1. Clone and build**
